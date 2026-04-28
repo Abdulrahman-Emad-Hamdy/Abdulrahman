@@ -1,0 +1,977 @@
+body { margin: 0;}
+.parent-1 {
+  width: 100%;
+  height: 565px;
+  background-color: #fcfdfd;
+  overflow: hidden;
+}
+.out {
+  margin-top: 50px;
+}
+.parent-1 .child-1 {
+  width: 36.5%;
+  float: left;
+  height: 600px;
+  margin-left: 200px;
+}
+.parent-1 .child-2 {
+  width: 25%;
+  float: right;
+  text-align: center;
+  margin-right: 300px;
+}
+
+.child-2 img {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 15px;
+}
+.clear-fax-1 {
+  clear: both;
+}
+.parent-1 .child-1 h1 {
+  margin-top: 0%;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 700;
+  font-size: 60px;
+  color: #101828;
+}
+.parent-1 .child-1 p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #4a5565;
+}
+.parent-1 .child-1 .bu1 {
+  color: #fff;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  background-color: black;
+  padding: 16px 32px;
+  border-radius: 10px;
+  border: solid 0px;
+  cursor: pointer;
+}
+.parent-1 .child-1 .bu2 {
+  color: #364153;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  background-color: #fcfdfd;
+  padding: 16px 32px;
+  margin-left: 15px;
+  border: solid 2px;
+  border-radius: 10px;
+  cursor: pointer;
+  border-color: #d1d5dc;
+}
+
+.con-1 {
+  width: 60px;
+  height: 60px;
+  background-color: #2b63f2;
+  border-radius: 15%;
+  overflow: auto;
+  margin: auto;
+}
+.shape-1 {
+  width: 30px;
+  height: 30px;
+  background-color: #fff;
+  border-radius: 10px;
+  margin-left: 15px;
+  margin-top: 15px;
+}
+.con-2 {
+  width: 60px;
+  height: 60px;
+  background-color: #18996b;
+  border-radius: 10px;
+  overflow: auto;
+  margin: auto;
+}
+.shape-2 {
+  width: 30px;
+  height: 30px;
+  background-color: #fff;
+  border-radius: 50%;
+  margin-left: 15px;
+  margin-top: 15px;
+}
+.con-3 {
+  width: 60px;
+  height: 60px;
+  background-color: #a11df0;
+  border-radius: 10px;
+  overflow: auto;
+  margin: auto;
+}
+.shape-3 {
+  width: 30px;
+  height: 30px;
+  background-color: #fff;
+  border-radius: 10%;
+  margin-left: 15px;
+  margin-top: 15px;
+}
+.contenr {
+  overflow: auto;
+  margin-bottom: 75px;
+}
+.parent-2 {
+  background-color: #f3e8ff;
+  width: 20%;
+  border-radius: 10px;
+  text-align: center;
+  padding: 25px 15px;
+  float: left;
+  margin-left: 220px;
+  border: 1px solid #c3d5f5;
+}
+.parent-3 {
+  background-color: #f3e8ff;
+  width: 20%;
+  border-radius: 10px;
+  text-align: center;
+  padding: 25px 15px;
+  float: left;
+  margin-left: 30px;
+  border: 1px solid #c3d5f5;
+}
+.parent-4 {
+  background-color: #f3e8ff;
+  width: 20%;
+  border-radius: 10px;
+  text-align: center;
+  padding: 33px 15px;
+  float: left;
+  margin-left: 30px;
+  border: 1px solid #c3d5f5;
+}
+.title {
+  text-align: center;
+  width: 50%;
+  margin: auto;
+  margin-top: 70px;
+}
+.title h2 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #101828;
+  margin-bottom: 0%;
+}
+.title p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #4a5565;
+  margin-bottom: 70px;
+}
+.contenr h3 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #101828;
+  margin-bottom: 0%;
+}
+.contenr p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #494a5a;
+  margin-bottom: 0%;
+}
+.clear-fax {
+  clear: both;
+}
+
+.choose {
+  width: 75%;
+  margin: auto;
+  overflow: auto;
+  margin-bottom: 50px;
+}
+.choose-us {
+  width: 55%;
+  float: left;
+  text-align: left;
+  margin-left: 15px;
+}
+.choose img {
+  width: 90%;
+  border-radius: 15px;
+}
+.text-ri {
+  width: 40%;
+  float: left;
+  margin-top: 0%;
+}
+.p1 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 0%;
+  color: #101828;
+}
+h4 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  margin-top: 0%;
+  color: #101828;
+}
+.p2 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serifS;
+  font-size: 16p;
+  font-weight: 400;
+  margin-top: 0%;
+  margin-bottom: 15px;
+  color: #4a5565;
+}
+.text-ri .one {
+  border-left: solid black;
+  padding-left: 20px;
+}
+.text-ri .two {
+  border-left: solid black;
+  padding-left: 20px;
+}
+.text-ri .three {
+  border-left: solid black;
+  padding-left: 20px;
+}
+
+.area {
+  width: 83%;
+  margin: auto;
+  margin-right: 50px;
+}
+
+.parent-5 {
+  margin-top: 100px;
+  background-color: #f9fafb;
+  overflow: hidden;
+}
+
+.avatar {
+  width: 21%;
+  background-color: #eff6ff;
+  margin: auto;
+  float: left;
+  margin-right: 33px;
+  border: 1px solid #d7dce4;
+  padding: 32px;
+  border-radius: 15px;
+  margin-left: 10px;
+}
+.avatar p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serifS;
+  font-size: 16p;
+  font-weight: 400;
+  margin-top: 0%;
+  margin-bottom: 15px;
+  color: #4a5565;
+}
+.parent-5 .avatar img {
+  width: 20%;
+  float: left;
+  border-radius: 50%;
+}
+.avatar h5 {
+  margin-left: 65px;
+  margin-bottom: 0px;
+  margin-top: 10px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 0%;
+  color: #101828;
+}
+.p-1 {
+  margin-top: 5px;
+  margin-left: 65px;
+}
+.member {
+  background-color: #f1f5f9;
+  width: 75%;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 15px;
+  padding: 15px;
+
+  margin-top: 75px;
+  margin-bottom: 75px;
+  border: 1px solid #dbdfe2;
+  padding: 42px 0px;
+}
+
+.member .part {
+  width: 25%;
+  float: left;
+  text-align: center;
+}
+.title-2 {
+  text-align: center;
+}
+.title-2 h2 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #101828;
+  margin-bottom: 0%;
+}
+
+.title-2 p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #4a5565;
+  margin-bottom: 70px;
+}
+.part p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #4a5565;
+  margin-top: 0%;
+}
+
+.part h4 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 0%;
+}
+
+.forms {
+  background-color: #fff;
+  margin: 80px 0px;
+}
+.forms .head-form {
+  text-align: center;
+}
+
+.form {
+  background-color: #f9fafb;
+  width: 50%;
+  margin: auto;
+  border-radius: 15px;
+  padding: 60px 90px 20px 40px;
+}
+.form input {
+  background-color: #f9fafb;
+  width: 100%;
+  height: 30px;
+  border: 1px solid #d1d5dc;
+  border-radius: 10px;
+  margin: 10px 0px;
+  padding: 15px 0px;
+  padding: 20px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #000;
+}
+.form .part {
+  width: 100%;
+  display: flex;
+}
+.part .first-name {
+  width: 48%;
+  margin-right: 75px;
+}
+.part .last-name {
+  width: 48%;
+}
+
+.ship {
+  width: 105%;
+  background-color: #f9fafb;
+  height: 65px;
+  border: 1px solid #d1d5dc;
+  border-radius: 10px;
+  margin: 10px 0px;
+  padding: 20px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #000;
+}
+textarea {
+  background-color: #f9fafb;
+  width: 100%;
+  height: 60px;
+  border: 1px solid #d1d5dc;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 10px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #000;
+}
+.form button {
+  width: 105%;
+  height: 65px;
+  border: 1px solid #000;
+  border-radius: 10px;
+  margin: 10px 0px;
+  padding: 20px;
+  background-color: #000;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+}
+.form p {
+  text-align: center;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #4a5565;
+}
+.forms .head-form h2 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #101828;
+}
+.head-form {
+  width: 41%;
+  margin: auto;
+}
+.forms .head-form p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #4a5565;
+  margin-bottom: 50px;
+}
+.forms .form label {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #364153;
+}
+
+.contenr-end {
+  background-color: #101828;
+  width: 100%;
+  padding-top: 70px;
+  padding-bottom: 10px;
+}
+.contenr-end .end {
+  width: 74%;
+  margin: auto;
+}
+.mother {
+}
+.mother .top-end {
+  width: 49%;
+  float: left;
+}
+.mother .bet-end {
+  width: 24%;
+  float: left;
+  margin-left: 21px;
+}
+.mother .bot-end {
+  width: 22%;
+  float: left;
+  margin-left: 21px;
+}
+
+.father {
+  margin-bottom: 50px;
+}
+.father .top-end {
+  width: 50%;
+  float: left;
+}
+.father .bot-end {
+  width: 50%;
+  float: left;
+  text-align: right;
+  margin-top: 0px;
+}
+.mother .top-end a {
+  margin-right: 20px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  margin-top: 0%;
+  color: #99a1af;
+}
+.mother .top-end h4 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  margin-top: 0%;
+  color: #ffffff;
+}
+.mother .top-end p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  margin-top: 0%;
+  color: #99a1af;
+}
+
+.mother .bet-end h5 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  margin-top: 0%;
+  color: #fff;
+}
+.mother .bet-end a {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  margin-top: 0%;
+  color: #99a1af;
+}
+.mother .bot-end h5 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  margin-top: 0%;
+  color: #fff;
+}
+.mother .bot-end h6 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  margin-top: 0%;
+  color: #fff;
+}
+.mother .bot-end p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  margin-top: 0%;
+  color: #99a1af;
+}
+.father .top-end p {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  margin-top: 0%;
+  color: #6a7282;
+}
+.father .bot-end a {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 0%;
+  color: #6a7282;
+  margin-right: 20px;
+}
+.father {
+  margin-bottom:;
+}
+hr {
+  border: 0px;
+  border-top: 0.5px solid #364153;
+}
+a {
+  text-decoration: none;
+}
